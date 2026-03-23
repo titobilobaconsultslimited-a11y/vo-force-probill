@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+.gradient-red {
+  background: linear-gradient(135deg, #ff3b30 0%, #ff6b5b 100%);
+}
+
+.btn-primary {
+  @apply bg-probill-red hover:bg-red-600 text-white font-bold py-3 px-8 rounded-lg transition duration-200;
+}
+
+.btn-secondary {
+  @apply border-2 border-probill-red text-probill-red hover:bg-probill-red hover:text-white font-bold py-3 px-8 rounded-lg transition duration-200;
+}
+
+.section-padding {
+  @apply px-4 py-12 md:px-8 md:py-24;
+}
